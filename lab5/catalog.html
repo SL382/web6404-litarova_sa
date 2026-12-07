@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог - Переплёт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__inner">
+            <h1 class="header__title">Каталог книг</h1>
+            <p class="header__slogan">Выбирайте с удовольствием</p>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <a href="index.html" class="menu-link">Главная</a>
+        <a href="catalog.html" class="menu-link menu-link--active">Каталог</a>
+        <a href="about.html" class="menu-link">О нас</a>
+        <a href="contacts.html" class="menu-link">Контакты</a>
+    </nav>
+
+    <main class="main">
+        <h2 class="main__title">Наши избранные книги</h2>
+        <p>Ниже представлены книги, которые мы особенно рекомендуем. Цены указаны в российских рублях.</p>
+
+        <div class="catalog-toolbar">
+            <p class="catalog-status" id="catalog-status" role="status">Загрузка каталога...</p>
+            <button class="form__button catalog-toolbar__btn" id="catalog-refresh" type="button">Обновить</button>
+        </div>
+
+        <section class="catalog-grid" id="catalog-grid"></section>
+
+        <p><a href="contacts.html">Свяжитесь с нами</a>, чтобы забронировать книгу или уточнить её наличие.</p>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Книжный магазин "Переплёт". Все права защищены.</p>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/catalog.js"></script>
+</body>
+</html>

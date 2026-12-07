@@ -1,0 +1,18 @@
+{
+  "/books": {
+    "get": {
+      "data": [
+        { "id": 1, "author": "Сергей Лукьяненко", "title": "Ночной дозор", "genre": "Городское фэнтези", "price": 690, "image": "img/dozor.jpeg" },
+        { "id": 2, "author": "Жан-Кристоф Гранже", "title": "Багровые реки", "genre": "Триллер", "price": 820, "image": "img/reki.jpg" },
+        { "id": 3, "author": "Франк Тилье", "title": "Головоломка", "genre": "Триллер", "price": 780, "image": "img/golovolomka.jpg" },
+        { "id": 4, "author": "Эрих Мария Ремарк", "title": "Три товарища", "genre": "Классика", "price": 640, "image": "img/remark.jpeg" },
+        { "id": 5, "author": "Григорий Остер", "title": "Вредные советы", "genre": "Детская литература", "price": 450, "image": "img/oster.jpeg" }
+      ]
+    }
+  },
+  "/feedback": {
+    "post": {
+      "data": { "status": "ok", "message": "Заявка принята" }
+    }
+  }
+}
